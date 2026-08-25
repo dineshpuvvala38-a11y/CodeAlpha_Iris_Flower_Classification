@@ -1,45 +1,52 @@
 # CodeAlpha Iris Flower Classification
 
-## Project Overview
+## 1. Project Overview
 
-This project is developed as part of the CodeAlpha Data Science Internship.
+This project is completed as part of the CodeAlpha Data Science Internship.
 
-The project uses Machine Learning to classify Iris flowers into three species:
+The objective of this project is to classify Iris flowers into three species using machine learning based on their flower measurements.
 
-- Iris-setosa
-- Iris-versicolor
-- Iris-virginica
+The three species are:
 
-## Dataset
+- Setosa
+- Versicolor
+- Virginica
 
-The project uses the Iris dataset, which contains measurements of:
+## 2. Objective
 
-- Sepal Length
-- Sepal Width
-- Petal Length
-- Petal Width
+The main objective is to build a machine learning classification model that can predict the species of an Iris flower from its measurements.
 
-## Technologies Used
+## 3. Dataset
 
-- Python
+The Iris dataset contains 150 observations and 5 columns.
+
+The four input features are:
+
+- Sepal length (cm)
+- Sepal width (cm)
+- Petal length (cm)
+- Petal width (cm)
+
+The target variable is the Iris species.
+
+The dataset contains no missing values.
+
+## 4. Technologies Used
+
+- Python 3.14.7
 - Pandas
 - NumPy
-- Scikit-learn
 - Matplotlib
+- Seaborn
+- Scikit-learn
 
-## Machine Learning Algorithm
+## 5. Machine Learning Algorithm
 
-The project uses a Machine Learning classification model to predict the species of an Iris flower based on its flower measurements.
+Logistic Regression was used as the classification algorithm.
 
-## Project Files
+## 5.1 How to Run
 
-- `iris_classification.py` – Main Python program
-- `requirements.txt` – Required Python libraries
-- `README.md` – Project documentation
-
-## How to Run
-
-Install the required libraries:
+Install the required libraries using:
 
 ```bash
 pip install -r requirements.txt
