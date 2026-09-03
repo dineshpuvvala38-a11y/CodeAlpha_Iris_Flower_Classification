@@ -1,0 +1,52 @@
+# SAP FICO – Week 5 Troubleshooting Task
+
+## Internship Task
+
+**Week 5 Task: SAP FICO Troubleshooting**
+
+## Objective
+
+The objective of this task is to understand common issues in SAP FICO and identify practical troubleshooting solutions.
+
+## Topics Covered
+
+* Posting Period is Closed
+* Missing or Incorrect Account Determination
+* Customer or Supplier Invoice Posting Error
+* Supplier Invoice Payment Block
+* Customer or Supplier Payment Block
+* Automatic Payment Bank Determination
+* Payment Currency Issue
+* Wrong G/L Account in SD Billing
+* Balance Carryforward Issue
+* Tax Posting Error
+* Cost Center / CO Assignment Error
+* Finance Transaction Authorization Error
+* Financial Report Data Issue
+
+## Troubleshooting Approach
+
+1. Understand and reproduce the business issue.
+2. Read the complete SAP error message.
+3. Check master data and configuration.
+4. Verify posting period and account assignments.
+5. Compare the failed transaction with a successful transaction.
+6. Correct the root cause through an authorized process.
+7. Retest the transaction.
+8. Document the solution and testing result.
+
+## Deliverable
+
+The detailed troubleshooting guide is provided in:
+
+**SAP_FICO_Week_5_Troubleshooting_Guide.docx**
+
+## References
+
+* SAP Help Portal
+* SAP Learning
+* SAP Customer and Product Documentation
+
+## Submitted By
+
+**P. Dinesh Rao**
